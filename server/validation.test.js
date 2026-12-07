@@ -1,0 +1,1 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {validTask} from './validation.js';test('valid title and status',()=>assert.equal(validTask({title:'Study',status:'Done'}),true));test('blank title rejected',()=>assert.equal(validTask({title:' '}),false));test('invalid status rejected',()=>assert.equal(validTask({title:'Study',status:'unknown'}),false));
