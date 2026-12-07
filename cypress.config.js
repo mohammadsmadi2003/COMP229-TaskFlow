@@ -1,1 +1,9 @@
-import {defineConfig} from 'cypress';export default defineConfig({video:true,e2e:{baseUrl:'http://localhost:3000'}});
+const { defineConfig } = require('cypress');
+
+module.exports = defineConfig({
+  video: true,
+  e2e: {
+    baseUrl: 'https://comp229-taskflow.onrender.com',
+    supportFile: false
+  }
+});
