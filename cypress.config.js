@@ -1,9 +1,11 @@
-const { defineConfig } = require('cypress');
+import { defineConfig } from 'cypress';
 
-module.exports = defineConfig({
+export default defineConfig({
   video: true,
   e2e: {
     baseUrl: 'https://comp229-taskflow.onrender.com',
-    supportFile: false
+    supportFile: false,
+    specPattern: 'cypress/e2e/**/*.cy.js',
+    pageLoadTimeout: 120000
   }
 });
